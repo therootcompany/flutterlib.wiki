@@ -1,0 +1,10 @@
+- Login
+- Sync list of servers / request data (ex: `GET https://example.com/`, expect 200, expect "magic string")
+- Show status
+- SSE for live updates
+- Dashboard
+  - Save status of monitors
+- Server-side
+  - save long-term status
+  - monitoring server subscribe to target server
+  - target server push to monitoring server (no http/sse polling)
