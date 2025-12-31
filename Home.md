@@ -9,3 +9,11 @@ Welcome to the flutterlib wiki!
   flutter create foo_bar
   pushd ./foo_bar/
   ```
+- Boilerplate
+  ```sh
+  flutter pub add --dev very_good_analysis
+  ```
+- Set your Chromium browser
+  ```sh
+  CHROME_EXECUTABLE="/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" flutter run -d chrome
+  ```
