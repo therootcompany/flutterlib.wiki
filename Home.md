@@ -8,6 +8,9 @@ Welcome to the flutterlib wiki!
   ```sh
   flutter create foo_bar
   pushd ./foo_bar/
+
+  # clear build cache after a flutter or xcode upgrade
+  flutter clean
   ```
 - Boilerplate
   ```sh
