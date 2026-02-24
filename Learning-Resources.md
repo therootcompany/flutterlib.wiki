@@ -1,0 +1,3 @@
+- Fireship: 12m overview: https://www.youtube.com/watch?v=1xipg02Wu8s
+- Flutter Mapp: 5h 2025 course: https://www.youtube.com/watch?v=3kaGC_DrUnw
+- Net Ninja: Tutorial for Beginners: https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ
